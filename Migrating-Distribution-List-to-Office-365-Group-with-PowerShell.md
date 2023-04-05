@@ -6,7 +6,8 @@ Before running this PowerShell script, the following prerequisites must be met:
 
 * You must have the Exchange Online PowerShell module installed.
 * You must be an Exchange Online administrator to run the script.
-* Code Overview
+
+# Code Overview
 
 
 
