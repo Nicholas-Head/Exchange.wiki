@@ -8,6 +8,7 @@ Before running this PowerShell script, the following prerequisites must be met:
 * You must be an Exchange Online administrator to run the script.
 
 ## Code
+https://github.com/Nicholas-Head/Exchange/blob/main/MigrateDistToM365Groups
 
 # Code Overview
 
